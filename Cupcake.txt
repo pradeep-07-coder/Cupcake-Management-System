@@ -1,0 +1,5 @@
+12,fruit&nut,classic,200.0,5
+13,brownie,seasonal,175.0,5
+45,coffeelate,classic,175.0,2
+11,vanila,classic,125.0,25
+16,chocolate,seasonal,175.0,10

@@ -1,0 +1,38 @@
+# Build output
+build/
+dist/
+out/
+target/
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# NetBeans
+nbproject/private/
+nbproject/build-impl.xml
+nbproject/genfiles.properties
+nbbuild/
+nbdist/
+nbactions.xml
+nb-configuration.xml
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Packaged artifacts
+*.jar
+*.war
+*.ear
+!lib/*.jar

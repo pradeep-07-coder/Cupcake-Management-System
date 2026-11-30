@@ -1,0 +1,4 @@
+11,Cashier02,123,Cashier
+12,Cashier03,123,Cashier
+13,Cashier04,123,Cashier
+15,cashier05,123,Cashier
